@@ -90,8 +90,3 @@ ChatGPT and Claude were used for coding guidance, debugging support, and report 
 ## Team Contributions
 
 | Member | Contribution |
-|---|---|
-| Mariam Alamoodi | Implemented and tuned CLAHE using validation data; created the CLAHE dataset; trained and evaluated the CLAHE-only model; measured computational cost and prepared related results. |
-| Fatima Alkaabi | Prepared and checked the dataset; preserved the fixed splits; filtered unsupported classes; created the rare-class oversampling dataset; trained and evaluated the baseline YOLOv8n model; prepared baseline figures and results. |
-| Amna Alneyadi | Implemented gray-world white balance; created the white-balance dataset; trained and evaluated the white-balance-only model; contributed to the shared evaluation procedure and report writing. |
-| Meera Al Neyadi | Implemented the combined white-balance + CLAHE pipeline; trained and evaluated the combined model; prepared the live demo, qualitative examples, pipeline diagram, and final presentation materials.|
